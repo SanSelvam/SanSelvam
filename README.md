@@ -7,11 +7,11 @@
 <img align="right" width="300" height="200" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif">
 
 
-🎓 B.Tech in Information Technology @ MVIT (CGPA: 8.56 till 3rd sem)
-👨‍💻 Skilled in Java, Python, C/C++, SQL with strong problem-solving fundamentals
+🎓 B.Tech in Information Technology @ MVIT (CGPA: 8.67 till 6th sem)
+👨‍💻 Skilled in Java, Datastructure, Oops, SQL with strong problem-solving fundamentals
 🚀 Hands-on with Full Stack Development, Cloud, IoT & AI/ML
 📚 Completed 800+ coding problems on SkillRack & active on LeetCode
-🔍 Interests: Web Development, AI, IoT Automation, Quantum Tech
+🔍 Interests: Web Development, Software Development 
 
 🌟 Strong foundation in Data Structures, Algorithms, and Web Tech
 
